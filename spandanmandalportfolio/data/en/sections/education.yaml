@@ -1,0 +1,29 @@
+# section information
+section:
+  name: Education
+  id: education
+  template: sections/education.html # Use "sections/education-alt.html for alternate template.
+  enable: true
+  weight: 4
+  showOnNavbar: true
+  # Can optionally hide the title in sections
+  # hideTitle: true
+
+degrees:
+  - name: Btech in Computer Science and Engineering
+    icon: fa-graduation-cap
+    timeframe: 2020-2023
+    institution:
+      name: Presidency University
+      url: "#"
+      logo: /images/sections/education/pu.png
+
+  - name: Diploma in Computer Science
+    icon: fa-graduation-cap
+    timeframe: 2017-2020
+    institution:
+      name: Graphic Era Hill University
+      url: "#"
+      logo: /images/sections/education/gehu.png
+    achievements:
+      - Silver Medalist in Computer Science

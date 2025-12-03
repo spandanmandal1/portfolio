@@ -1,0 +1,10 @@
+# Meta description for your site.  This will help the search engines to find your site.
+description: Portfolio and personal blog of Spandan Mandal.
+
+# Specify OpenGraph Headers
+og:
+  title: Spandan Mandal
+  description: Portfolio and personal blog of Spandan Mandal.
+  image: images/author/spandanmandal.png
+  type: website
+  url: https://spandanmandal.github.io

@@ -1,0 +1,4 @@
+[submodule "spandanmandalportfolio/public"]
+	path = spandanmandalportfolio/public
+	url = https://github.com/spandanmandal1/spandanmandal.github.io.git
+	branch = main

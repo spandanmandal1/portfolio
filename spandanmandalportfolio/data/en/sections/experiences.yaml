@@ -1,0 +1,42 @@
+# section information
+section:
+  name: Experiences
+  id: experiences
+  enable: true
+  weight: 3
+  showOnNavbar: true
+  # Can optionally hide the title in sections
+  # hideTitle: true
+
+# My experiences
+experiences:
+  - company:
+      name: PreExample Co.
+      url: "https://www.example.com"
+      location: Nowhere
+      logo: /images/sections/experiences/company2.jpg
+      # Can optionally show a different logo for dark theme
+      # darkLogo: /images/sections/experiences/company2.jpg
+      overview: PreExample Co. is a gateway company to enter into Example co. So, nothing special here.
+    positions:
+      - designation: Software Engineer
+        start: March 2016
+        end: May 2017
+        responsibilities:
+          - Write lots of example codes.
+          - Read lots of examples.
+          - See lots of example videos.
+
+  - company:
+      name: Unikaksha.
+      url: "https://www.example.com"
+      location: Remote
+      logo: /images/sections/experiences/company3.jpg
+      overview: Streamlined software delivery by automating deployments and infrastructure, boosting release speed and system reliability.
+    positions:
+      - designation: Intern
+        start: Jun 2023
+        end: July 2024
+        responsibilities:
+          - Deployed and maintained production-grade cloud-native applications on AWS, achieving secure and cost-effective scalability across services.
+          - some other responsibilities.
